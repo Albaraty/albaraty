@@ -1,0 +1,6 @@
+{
+  "name": "عيسى البرطي للسفريات والمواصلات",
+  "description": "حجز رحلات النقل البري بين تعز وعدن مع عيسى البرطي للسفريات والمواصلات - رحلتك معنا... راحة وأمان",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

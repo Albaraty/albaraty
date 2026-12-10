@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Cairo', sans-serif;
+    @apply bg-slate-50 text-slate-800 antialiased selection:bg-amber-400 selection:text-slate-900;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
