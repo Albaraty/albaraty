@@ -1,6 +1,6 @@
 import React from 'react';
 import { ShieldCheck, MapPin, Clock, Users, ArrowLeft, PhoneCall, MessageCircle } from 'lucide-react';
-import vehicleImg from '../assets/images/toyota_hiace_high_roof_1796755228859.jpg';
+import vehicleImg from '../assets/images/bus-side-1.jpg';
 
 interface HeroProps {
   onOpenBooking: () => void;
