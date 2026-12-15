@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { TripsSection } from './components/TripsSection';
@@ -99,6 +100,9 @@ export default function App() {
         onUpdateStatus={handleUpdateStatus}
         onDeleteBooking={handleDeleteBooking}
       />
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
 
     </div>
   );
