@@ -32,7 +32,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
 
             {/* Description */}
             <p className="text-lg text-slate-300 max-w-2xl leading-relaxed">
-              خدمة نقل بري يومية متميزة على متن أحدث سيارات <strong className="text-white">تويوتا هايس هاي روف (بلكة)</strong> تتسع لـ 14 راكباً. انطلاق من <span className="text-amber-300">جولة بيرباشا (تعز)</span> وصولاً إلى <span className="text-amber-300">جولة السفينة (عدن)</span>.
+              خدمة نقل بري يومية متميزة على متن أحدث سيارات <strong className="text-white">باصات هايس بلكة خليجي</strong> تتسع لـ 14 راكباً. انطلاق من <span className="text-amber-300">جولة بيرباشا (تعز)</span> وصولاً إلى <span className="text-amber-300">جولة السفينة (عدن)</span>.
             </p>
 
             {/* Feature Highlights Pills */}
@@ -98,12 +98,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenBooking }) => {
               <div className="relative bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-2xl">
                 <div className="absolute top-4 right-4 z-10 bg-slate-950/80 backdrop-blur-md text-amber-400 border border-amber-500/30 px-3.5 py-1.5 rounded-full text-xs font-bold flex items-center gap-1.5 shadow-lg">
                   <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-                  <span>تويوتا هايس هاي روف (بلكة)</span>
+                  <span>باصات هايس بلكة خليجي</span>
                 </div>
                 
                 <img
                   src={vehicleImg}
-                  alt="سيارة تويوتا هايس هاي روف عيسى البرطي للسفريات"
+                  alt="سيارة باصات هايس بلكة خليجي عيسى البرطي للسفريات"
                   className="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700"
                 />
 

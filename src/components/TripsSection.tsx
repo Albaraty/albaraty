@@ -78,7 +78,7 @@ export const TripsSection: React.FC<TripsSectionProps> = ({ onOpenBooking }) => 
                 <Car className="w-4 h-4 text-amber-600" />
                 <span>نوع المركبة</span>
               </div>
-              <div className="text-lg font-black text-slate-900">تويوتا هايس هاي روف</div>
+              <div className="text-lg font-black text-slate-900">باصات هايس بلكة خليجي</div>
               <p className="text-xs text-slate-500">النوع المتعارف عليه محلياً «بلكة» مكيف ومرتب.</p>
             </div>
 
